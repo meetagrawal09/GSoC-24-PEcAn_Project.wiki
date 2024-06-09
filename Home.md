@@ -9,8 +9,11 @@
 ### Deliverables
 #### Unit Testing 
 
-1. Do Conversions sub-workflow
-2. Meta Analysis sub-workflow
+| Workflow | PR Link |
+|----------|----------|
+|do_conversions sub-workflow| [#3297](https://github.com/PecanProject/pecan/pull/3297) |
+|Meta Analysis sub-workflow| [#3298](https://github.com/PecanProject/pecan/pull/3298) |
+
 
 #### Integration Testing 
 
