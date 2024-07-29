@@ -2,9 +2,8 @@
 
 ### Title : PEcAn Code Hardening by Integration Tests
 
-### Mentors
-- Chris Black ([@infotroph](https://github.com/infotroph))
-- Michael Dietze ([@mdietze](https://github.com/mdietze))
+### Mentor : Chris Black ([@infotroph](https://github.com/infotroph))
+
 
 ### Deliverables
 #### Unit Testing 
