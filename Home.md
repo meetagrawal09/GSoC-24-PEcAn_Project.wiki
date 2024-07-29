@@ -17,9 +17,8 @@
 
 #### Integration Testing 
 
-1. Sub-workflows
-2. Single site, single model runs
-3. Ensemble runs
+1. Sub-workflows : [#3306](https://github.com/PecanProject/pecan/pull/3306)
+2. Single site, single model runs : [#3345](https://github.com/PecanProject/pecan/pull/3345)
 
 #### Upgrading testing using pecan-status-board
 
